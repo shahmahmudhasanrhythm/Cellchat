@@ -1,10 +1,16 @@
-# 🔬 CellChat
+<p align="center"><img src="docs/card.png" alt="CellChat" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/shahmahmudhasanrhythm/cellchat/actions/workflows/tests.yml"><img src="https://github.com/shahmahmudhasanrhythm/cellchat/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/license-MIT-5eead4" alt="MIT license">
+</p>
 
 **Talk to your single-cell data.** CellChat clusters single-cell RNA-seq data, names each cluster's cell type from its marker genes, and lets you ask an LLM questions like *"why is cluster 3 NK cells and not CD8 T cells?"* The LLM may answer only from the statistical evidence and a curated gene knowledge base, and the annotations are scored against expert labels.
 
 It's a small, testable version of my research interest: making biology models explain themselves.
 
-![Synthetic demo](docs/synthetic_map.png)
+<p align="center"><img src="docs/demo.gif" alt="CellChat demo" width="640"></p>
 
 ## How it works
 
