@@ -8,7 +8,7 @@
 
 **Talk to your single-cell data.** CellChat clusters single-cell RNA-seq data, names each cluster's cell type from its marker genes, and lets you ask an LLM questions like *"why is cluster 3 NK cells and not CD8 T cells?"* The LLM may answer only from the statistical evidence and a curated gene knowledge base, and the annotations are scored against expert labels.
 
-It's a small, testable version of my research interest: making biology models explain themselves.
+The question behind it: can an AI explain a biology prediction using only real evidence, and can we check that it did?
 
 <p align="center"><img src="docs/demo.gif" alt="CellChat demo" width="640"></p>
 

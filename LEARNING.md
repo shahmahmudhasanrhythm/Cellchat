@@ -43,7 +43,7 @@ For each gene, the Wilcoxon rank-sum test asks: *are this cluster's values gener
 - **Margin:** the gap to the runner-up. A label with a small margin is a guess, and the app says so.
 - **Grounding:** the LLM gets only `evidence_block(...)`. Read the `SYSTEM` prompt. `tests/test_cellchat.py::test_llm_prompt_contains_only_given_evidence` checks what is actually sent.
 
-**Why this matters for TEKT:** this is the same question at small scale. A model (here, statistics + rules) makes a prediction, and an LLM explains it *using only what the model actually saw*. If you can measure whether the explanations are faithful here, you have a tiny test bed for your research.
+**Why this matters:** a model (here, statistics + rules) makes a prediction, and an LLM explains it *using only what the model actually saw*. Explainable AI in biology is an active research area, and this is a small test bed where you can actually measure whether the explanations stay faithful to the evidence.
 
 ## Then: the experiment that makes this a research project
 
